@@ -20,6 +20,8 @@ VyomaCSS is not trying to replace Bootstrap or Tailwind. It is built to **teach*
 
 ## 🚀 Getting Started
 
+VyomaCSS can be used via **CDN**, **npm**, or directly in **SCSS projects**.
+
 ### Installation (via npm)
 
 ```bash
@@ -27,6 +29,18 @@ npm install vyomacss
 ```
 
 ### Using in HTML
+
+#### Option 1: CDN (Quick Start)
+
+```html
+<link rel="stylesheet" href="https://psjdeveloper.github.io/vyomacss/dist/vyoma.css">
+```
+
+#### Option 2: Local (node_modules)
+
+```html
+<link rel="stylesheet" href="node_modules/vyomacss/dist/vyoma.css">
+```
 
 ```html
 <link rel="stylesheet" href="node_modules/vyomacss/dist/vyoma.css">
